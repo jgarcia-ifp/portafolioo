@@ -1,0 +1,39 @@
+h1, p, div{
+    width: 800px;
+    margin: 10px auto;
+    font-family:'Times New Roman', Times, serif
+}
+
+img{
+    width: 128px;
+    height: 128px;
+    background: black;
+    margin: 10px;
+}
+
+.left{
+    float:left;
+}
+
+.right {
+    float:right;
+}
+
+
+
+.columna{
+    width: 48%;
+}
+
+h1{
+    clear: both;
+}
+
+.capitular {
+    width: 20px;
+    right: 20px;
+}
+
+body{
+    background: bisque
+}

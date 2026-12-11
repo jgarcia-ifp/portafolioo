@@ -1,0 +1,276 @@
+.taulell{
+    width:800px;
+    height:800px;  
+    background-color: ivory;
+    border: solid 10px maroon;
+    margin:auto;
+}
+
+
+.filera{
+    height:100px;
+    background:red;
+    font-size:0;
+}
+
+.casella {
+    height: 100px;
+    width:100px;
+    background: black;
+    display: inline-block;
+}
+
+.casellas:nth-child(2n){
+    background:white;
+}
+
+.filera:nth-child(2n){
+    background: cyan;
+}
+
+
+.filera:nth-child(odd) .casella:nth-child(odd){
+    background: white;
+    background-image: linear-gradient(45deg, white 30%, grey 100% )
+}
+
+.filera:nth-child(odd) .casella:nth-child(even) {
+    background: black;
+    background-image:linear-gradient(45deg, #444, #000);
+}
+.filera:nth-child(even) .casella:nth-child(odd){
+    background: black;
+    background-image:linear-gradient(45deg, #444, #000);
+
+}
+.filera:nth-child(even) .casella:nth-child(even){
+    background: white;
+    background-image: linear-gradient(45deg, white 30%, grey 100% )
+}
+
+.fitxa{
+    width:80;
+    height: 80px;
+    background: red;
+    background-image: radial-gradient( red 70%, orangered 100%);
+    border-radius: 50%;
+    margin: 10px 10px;
+    box-shadow: 0px 0px 3px grey, 
+    inset -5px -5px 5px black;
+}
+
+/*
+.filera:nth-child(1) .fitxa{
+    background-color: yellow;
+}
+
+.filera:nth-child(2) .fitxa{
+    background-color:yellow
+}
+
+
+.filera:nth-child(1) .fitxa, .filera:nth-child(2) .fitxa{
+    background-color:yellow;
+}
+
+*/
+
+.filera:nth-child(n+3) .fitxa{
+    background: green;
+}
+.filera:nth-child(8) .casella:nth-child(1) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(2) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(3) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(4) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(5) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(6) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(7) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(8) .casella:nth-child(8) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera.filera:nth-child(n+7) .fitxa{
+    background:orange;
+}
+
+.filera:nth-child(7) .casella:nth-child(1) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(7) .casella:nth-child(2) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+.filera:nth-child(7) .casella:nth-child(3) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+.filera:nth-child(7) .casella:nth-child(4) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+.filera:nth-child(7) .casella:nth-child(5) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+.filera:nth-child(7) .casella:nth-child(6) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+.filera:nth-child(7) .casella:nth-child(7) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+.filera:nth-child(7) .casella:nth-child(8) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: -200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(1) .fitxa{
+    background:red;
+}
+
+.filera:nth-child(1) .casella:nth-child(1) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(2) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(3) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(4) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+.filera:nth-child(1) .casella:nth-child(5) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(6) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(7) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(1) .casella:nth-child(8) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(1) .fitxa{
+    background: red;
+}
+
+.filera:nth-child(2) .casella:nth-child(1) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(2) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(3) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(4) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(5) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(6) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(7) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}
+
+.filera:nth-child(2) .casella:nth-child(8) .fitxa:hover{
+    background: pink;
+    position: relative;
+    top: 200px;
+}

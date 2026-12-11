@@ -1,0 +1,115 @@
+body {
+    background: 
+    text align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #fff;
+background-color: #debb21;
+background-color: #f7c542;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Cg fill-rule='evenodd'%3E%3Cg id='charlie-brown' fill='%23ff9325' fill-opacity='0.4'%3E%3Cpath d='M9.8 12L0 2.2V.8l10 10 10-10v1.4L10.2 12h-.4zm-4 0L0 6.2V4.8L7.2 12H5.8zm8.4 0L20 6.2V4.8L12.8 12h1.4zM9.8 0l.2.2.2-.2h-.4zm-4 0L10 4.2 14.2 0h-1.4L10 2.8 7.2 0H5.8z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.imperial-script-regular {
+  font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.cap, .cos, .peu{
+    width: 960px;
+    margin: auto;
+    overflow: hidden;
+}
+
+h1,h2,.menu {
+    width: 960px;
+    margin: auto;
+    padding: 10px 20px 0 20px;
+    text-align:center;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight:900;
+    text-transform: uppercase;
+    line-height: 64px;
+    border-radius: 50px;
+}
+
+h2 {
+    font-size: 24px;
+    
+}
+
+.menu {
+    font-size: 16px;
+}
+
+nav {
+    height:400px;
+    width: 25%;
+    float: left;
+}
+
+main {
+    height:425px;
+    width: 50%;
+    float: left;
+    overflow-y:scroll;
+}
+
+aside{
+    height: 400px;
+    width: 25%;
+    float: left;
+}
+
+.cos{
+
+}
+
+img{
+    width:100%;
+    height: 300px;
+    background: grey;
+}
+
+h3{
+    font-size: 24px;
+    font-weight:700;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p{
+    text-align: justify;
+}
+
+article{
+    margin-bottom: 48px;
+}
+
+li{
+    list-style-type:none;
+    padding: 15px;
+}
+
+a{
+    margin: 10px;
+    text-decoration: none;
+    display: block;
+}
+
+p{
+    font-weight:300;
+    line-height: 100%;
+}
+
+a:hover{
+    background: red;
+    display: block;
+}
+
+p, h1, h2, h3, li, ol{
+    color: white;
+}
